@@ -1,0 +1,8 @@
+{
+  "name": "liquidity-locker-v1",
+  "version": "1.0.0",
+  "description": "Smart contract for time-locking LP tokens",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
